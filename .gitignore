@@ -1,28 +1,29 @@
+# Secrets & local configs
 config.py
-__pycache__/
-*.pyc
-*.log
-*.json
-trade_fills.txt
-.venv/
-
 ETH/config_eth.py
-ETH/__pycache__/
-ETH/*.pyc
-ETH/*.log
-ETH/*.json
-ETH/trade_fills.txt
+.env
+.env.*
 
-venv/
+# Environments, caches & IDE
 .venv/
+venv/
 **/__pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+
+# Logs, state & trade dumps
 *.log*
 *.json
-.DS_Store
-config.py
-ETH/config_eth.py
 trade_fills.txt
 ETH/trade_fills.txt
 profit_log.txt
+portfolio_baseline.txt
+ETH/portfolio_baseline.txt
 trade_history.csv
+
+# Backups & scratch
+backups/
+Temp.py
